@@ -218,43 +218,65 @@ From the front, the conduit appears as a dot coming out of the ground at the off
 | Singlemode Fibre Cable 50m (LC-LC UPC, OS2 duplex) | 2 | $30.00 ea |
 | **FS.com total** | | **$77.00** (incl. shipping) |
 
-### ✅ Ordered — Bunnings (click & collect)
+### ✅ Ordered — Bunnings (click & collect) — Order W284563057-1
 
-| Item | Qty | Price (inc GST) |
-|------|-----|-------|
-| Brush Plate Wall Cover | 2 | $10.71 ea |
-| Mounting C-Clip/Bracket (plasterboard) | 1 | $3.32 |
-| Weatherproof Pull Box (Deta 108×108×76mm Adaptable Box) | 1 | $17.70 |
-| 20mm PVC Conduit Mounting Clips | 20 | $0.36 ea |
-| Drywall/Jab Saw | 1 | $5.98 |
-| Split Loom Tubing 3m (16mm) | 1 | $13.04 |
-| **Bunnings order 1 total** | | **$68.66** |
+| Item | I/N | Qty | Price (inc GST) |
+|------|-----|-----|-------|
+| Brush Plate Wall Cover | 0322381 | 2 | $10.71 ea |
+| Mounting C-Clip/Bracket (plasterboard) | 0310775 | 1 | $3.32 |
+| Weatherproof Pull Box (Deta 108×108×76mm Adaptable Box) | 4330859 | 1 | $17.70 |
+| ~~20mm PVC Conduit Mounting Clips~~ | 0963492 | ~~20~~ | ~~$7.20~~ ⚠️ **Returning — replacing with 25mm** |
+| Drywall/Jab Saw | 5710163 | 1 | $5.98 |
+| Split Loom Tubing 3m (16mm) | 0381015 | 1 | $13.04 |
+| **Bunnings order 1 total** | | | **$68.66** |
 
-### ✅ Ordered — Bunnings Airport (click & collect)
+### ✅ Ordered — Bunnings Airport (click & collect) — Order W284583405-1
 
-| Item | Qty | Price (inc GST) |
-|------|-----|-------|
-| 20mm Rigid Conduit (4m lengths) | 10 | $7.58 ea |
-| 20mm Conduit Adaptors with Lock Ring | 2 | $0.48 ea |
-| Polyester Pull String 80m | 1 | TBC |
-| Polyfilla Gap Filler | 1 | TBC |
-| **Bunnings Airport total** | | **TBC** |
+| Item | I/N | Qty | Price (inc GST) |
+|------|-----|-----|-------|
+| ~~20mm Conduit Adaptors with Lock Ring~~ | 0963443 | ~~2~~ | ~~$0.96~~ ⚠️ **Returning — replacing with 25mm** |
+| Polyester Pull String 80m | 4310941 | 1 | $4.65 |
+| Polyfilla Gap Filler | 0409463 | 1 | $10.30 |
+| **Bunnings Airport total** | | | **$15.91** |
 
-### ✅ Ordered — Mitre 10 (delivery — couplers)
+### ✅ Ordered — Bunnings Airport (click & collect) — Order W284566021-1
+
+| Item | I/N | Qty | Price (inc GST) |
+|------|-----|-----|-------|
+| ~~20mm Rigid PVC Conduit (4m lengths)~~ | 0829430 | ~~10~~ | ~~$75.80~~ ⚠️ **Returning — replacing with 25mm** |
+
+### ↩️ Bunnings Returns Summary
+
+| Order | I/N | Item | Qty | Refund |
+|-------|-----|------|-----|--------|
+| W284566021-1 | 0829430 | 20mm Rigid PVC Conduit 4m | 10 | $75.80 |
+| W284583405-1 | 0963443 | 20mm Adaptor w/Lock Ring | 2 | $0.96 |
+| W284563057-1 | 0963492 | 20mm Mount Clip 1PK | 20 | $7.20 |
+| | | **Total refund** | | **$83.96** |
+
+### ✅ Ordered — Mitre 10 (delivery — couplers) — Order #3000339356
 
 | Item | Qty | Price |
 |------|-----|-------|
-| 20mm Conduit Couplers/Joiners | 10 | $1.02 ea |
+| ~~20mm Conduit Plain Coupling~~ | ~~8~~ | ~~$1.02 ea ($8.16)~~ ⚠️ **Returning — replacing with 25mm** |
 | Delivery fee | | $13.00 |
-| **Mitre 10 couplers total** | | **$23.20** |
+| **Mitre 10 couplers total** | | **$21.16** |
 
-### ✅ Ordered — Mitre 10 (delivery — sweep bends)
+### ✅ Ordered — Mitre 10 (delivery — sweep bends) — Order #3000338485
 
 | Item | Qty | Price |
 |------|-----|-------|
-| 20mm Conduit Sweep Bends | 5 | $6.28 ea |
+| ~~20mm Conduit 90 Degree Sweep Bend~~ | ~~5~~ | ~~$6.28 ea ($31.40)~~ ⚠️ **Returning — replacing with 25mm** |
 | Delivery fee | | $8.00 |
-| **Mitre 10 delivery total** | | **$39.40** |
+| **Mitre 10 sweep bends total** | | **$39.40** |
+
+### ↩️ Mitre 10 Returns Summary
+
+| Order | Item | Qty | Refund (items only) |
+|-------|------|-----|--------|
+| 3000339356 | 20mm Conduit Plain Coupling | 8 | $8.16 |
+| 3000338485 | 20mm Conduit 90° Sweep Bend | 5 | $31.40 |
+| | **Total refund** | | **$39.56** |
 
 ### ✅ Ordered — Mitre 10 (click & collect)
 
@@ -276,17 +298,23 @@ From the front, the conduit appears as a dot coming out of the ground at the off
 
 ### ❌ Still need to buy — Ideal Electrical (in-store)
 
-| Item | Qty | Link |
-|------|-----|------|
-| 20mm Conduit Female Bush (uPVC) | 10 | [Marley 20mm Bush](https://www.ideal.co.nz/products/mar1820g) |
+All 25mm conduit and fittings to be sourced here (replacing returned 20mm items from Bunnings/Mitre 10).
+
+| Item | Qty | Notes |
+|------|-----|-------|
+| 25mm Rigid Conduit (4m lengths) | 8 | ~25m needed + waste margin |
+| 25mm Conduit Couplers/Joiners | 8 | 3 needed for straight joins + spares |
+| 25mm Conduit Sweep Bends | 6 | Replacing 5 from Mitre 10 (need 6 total) |
+| 25mm Conduit Adaptors with Lock Ring | 4 | Replacing 2 from Bunnings (need 4 — 2 per pull box) |
+| 25mm Conduit Mounting Clips | 20 | Replacing 20mm from Bunnings |
+| 25mm Conduit Female Bush (uPVC) | 10 | Was 20mm Marley bush |
 | CRC Wire Pulling Lubricant | 1 | [CRC Lubricant](https://www.ideal.co.nz/products/crc2053) |
-| 20mm Conduit Couplers/Joiners | 4 | Ask at counter — standard 20mm PVC coupling |
 
 ### Spent so far: ~$744
 
-### Estimated remaining (bushes + lube): ~$25
+### Estimated remaining (25mm conduit + fittings + lube from Ideal): TBC
 
-### Estimated Grand Total: ~$769
+### Estimated Grand Total: TBC (will update after Ideal visit + Bunnings/Mitre 10 refunds)
 
 ## Raw Measurements Reference
 
@@ -403,7 +431,7 @@ Front elevation looking at the house wall where the downpipe is. Right side is t
 
 **Tools needed:** Drill, 25mm spade bit, hacksaw, spade/shovel, tape measure, pencil, spirit level
 
-**Parts needed:** 10× conduit (4m), 10× couplers, 6× sweep bends, 2× pull boxes, 4× pull box adaptors, 20× mounting clips, 10× conduit bushes, PVC cement, silicone sealant
+**Parts needed:** 8× 25mm conduit (4m), 8× 25mm couplers, 6× 25mm sweep bends, 2× pull boxes, 4× 25mm pull box adaptors with lock ring, 20× 25mm mounting clips, 10× 25mm conduit bushes, PVC cement, silicone sealant
 
 **Steps:**
 
@@ -417,7 +445,7 @@ Front elevation looking at the house wall where the downpipe is. Right side is t
 
 5. **Install sweep bend 2.** At the turn from the path crossing to the horizontal path, glue a sweep bend.
 
-6. **Install pull box 1 at bend 3.** At the corner where the horizontal path meets the driveway edge, dig a hole for the pull box. Connect conduit to the pull box using the 20mm adaptors with lock rings — one on each side.
+6. **Install pull box 1 at bend 3.** At the corner where the horizontal path meets the driveway edge, dig a hole for the pull box. Drill 25mm holes in the pull box walls, then connect conduit using the 25mm adaptors with lock rings — one on each side.
 
 7. **Dig the trench alongside the driveway.** From pull box 1, dig a 30cm deep trench alongside the driveway edge through the grass, heading towards the office. Lay conduit, glue joints, backfill.
 
